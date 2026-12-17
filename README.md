@@ -6,6 +6,6 @@ I use statistical and computational methods to study elections, legislative beha
 
 🎮 Other than that, I'm also into playing video games[^1] and (sometimes) exercising
 
-[Website](https://felipelamarca.com/) · [CV](https://felipelamarca.com/cv/) · [Email](mailto:felipe.lamarca@hotmail.com)
+[Website](https://felipelamarca.com/) &emsp; [CV](https://felipelamarca.com/cv/) &emsp; [Email](mailto:felipe.lamarca@hotmail.com)
 
 [^1]: Big fan of the Assassin's Creed and God of War franchises. Also had much fun playing Hogwarts Legacy 🔮
